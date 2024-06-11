@@ -11,7 +11,14 @@ The objective of this lab is to introduce basic variable usage in MicroPython an
 
 ## Setup
 1. Connect your micro:bit to your computer using the MicroUSB cable.
-2. Open your preferred MicroPython editor (e.g., Mu editor).
+2. Open PyCharm.
+3. Install the MicroPython plugin in PyCharm.
+   - Go to `File` > `Settings` > `Plugins`.
+   - Search for "MicroPython" and install the plugin.
+4. Configure PyCharm to use the micro:bit:
+   - Go to `File` > `Settings` > `Languages & Frameworks` > `MicroPython`.
+   - Set the path to the MicroPython interpreter.
+   - Select `BBC micro:bit` as the device.
 
 ## Code Explanation
 
@@ -95,9 +102,10 @@ print("Hello world")
 ```
 
 ### Running the Code
-1. Copy the complete code into your MicroPython editor.
+1. Copy the complete code into your PyCharm editor.
 2. Save the file with a `.py` extension.
 3. Flash the code onto your micro:bit.
+   - Use the PyCharm MicroPython plugin to upload the code to the micro:bit.
 
 When the code runs, you will see the custom LED pattern followed by a happy face, and the float value scrolling across the LED matrix. The message "Hello world" will be printed to the serial monitor.
 
