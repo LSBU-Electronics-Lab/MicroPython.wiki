@@ -22,100 +22,44 @@ The objective of this lab is to control the lights of the Cute Bot using MicroPy
 
 ## Code Explanation
 
-### Step 1: Control Micro:bit LEDs
-Let's start by controlling the LEDs on the micro:bit.
-
-```python
-from microbit import *
-
-# Turn on an LED at position (0, 0)
-display.set_pixel(0, 0, 9)
-sleep(1000)
-
-# Turn off the LED
-display.set_pixel(0, 0, 0)
-sleep(1000)
-
-# Display a pattern
-pattern = Image("90009:"
-                "09090:"
-                "00900:"
-                "09090:"
-                "90009")
-display.show(pattern)
-sleep(2000)
-```
-
-### Step 2: Control Cute Bot LEDs
-Next, let's control the LEDs on the Cute Bot.
-
-```python
-from microbit import *
-
-# Define a function to set the headlights
-def set_headlights(left, right):
-    pin0.write_analog(left)
-    pin1.write_analog(right)
-
-# Turn on both headlights
-set_headlights(1023, 1023)
-sleep(2000)
-
-# Turn off both headlights
-set_headlights(0, 0)
-sleep(2000)
-
-# Blink headlights
-for _ in range(5):
-    set_headlights(1023, 1023)
-    sleep(500)
-    set_headlights(0, 0)
-    sleep(500)
-```
-
 ### Complete Code
-Combine the steps above into a single script:
+Here is the complete code with comments:
 
 ```python
 from microbit import *
 
-# Turn on an LED at position (0, 0)
-display.set_pixel(0, 0, 9)
-sleep(1000)
+car_address = 0x010
+left_light = 0x04
+right_light = 0x08
 
-# Turn off the LED
-display.set_pixel(0, 0, 0)
-sleep(1000)
+def set_car_lights(light, R, G, B):
+    """
+    Set the color of the car lights.
 
-# Display a pattern
-pattern = Image("90009:"
-                "09090:"
-                "00900:"
-                "09090:"
-                "90009")
-display.show(pattern)
-sleep(2000)
+    :param light: left_light=0x04, right_light=0x08
+    :param R: Red intensity (0-255)
+    :param G: Green intensity (0-255)
+    :param B: Blue intensity (0-255)
+    """
+    if R > 255 or G > 255 or B > 255:
+        raise ValueError
 
-# Define a function to set the headlights
-def set_headlights(left, right):
-    pin0.write_analog(left)
-    pin1.write_analog(right)
+    i2c.write(car_address, bytearray([light, R, G, B]))
 
-# Turn on both headlights
-set_headlights(1023, 1023)
-sleep(2000)
-
-# Turn off both headlights
-set_headlights(0, 0)
-sleep(2000)
-
-# Blink headlights
-for _ in range(5):
-    set_headlights(1023, 1023)
-    sleep(500)
-    set_headlights(0, 0)
-    sleep(500)
+try:
+    # Attempt to set the left light color
+    set_car_lights(left_light, 300, 3, 3)
+    # Attempt to set the right light color
+    set_car_lights(right_light, 0, 255, 0)
+except ValueError:
+    print("There was an error")
 ```
+
+### Code Explanation
+- **Imports**: The code starts by importing the necessary `microbit` module.
+- **Address and Light Definitions**: It defines the I2C address for the car (`car_address`) and constants for the left (`left_light`) and right (`right_light`) lights.
+- **set_car_lights Function**: This function sets the color of the specified car light. It takes parameters for the light (left or right) and the RGB color values. The function raises a `ValueError` if any color value exceeds 255.
+- **try-except Block**: In the `try` block, the function attempts to set the left light with an invalid value (`300` for red), which will trigger the `ValueError`. It then attempts to set the right light with valid values. The `except` block catches the `ValueError` and prints an error message.
 
 ### Running the Code
 1. Copy the complete code into your PyCharm editor.
@@ -123,9 +67,9 @@ for _ in range(5):
 3. Flash the code onto your micro:bit.
    - Use the PyCharm MicroPython plugin to upload the code to the micro:bit.
 
-When the code runs, the micro:bit will control the LEDs on the micro:bit itself and the Cute Bot's headlights.
+When the code runs, it will attempt to set the colors of the car lights, and handle any errors that occur due to invalid values.
 
 ## Conclusion
-This lab introduces you to controlling LEDs in MicroPython and how they can be used to control the Cute Bot's micro:bit and headlights.
+This lab introduces you to controlling LEDs in MicroPython and how they can be used to control the Cute Bot's micro:bit LEDs. You learned how to set the color of the car lights and handle potential errors.
 
-For more detailed tutorials and further labs, you can refer to the [LSBU Electronics Lab GitHub repository](https://github.com/LSBU-Electronics-Lab/MicroPython).
+For more detailed tutorials and further labs, you can refer to the [LSBU Electronics Lab GitHub repository](https://github.com/LSBU-Electronics-Lab/MicroPython/tree/master).
