@@ -2,6 +2,9 @@
 
 Welcome to the MicroPython labs for the micro:bit! These labs are designed to help you learn how to program the micro:bit using MicroPython. Each lab covers different aspects of programming and hardware control, such as using sensors, controlling LEDs, and more. By the end of these labs, you'll have a solid understanding of how to write and run MicroPython code on the micro:bit.
 
+# WIKI
+For more detailed tutorials and resources, refer to the [LSBU Electronics Lab Wiki](https://github.com/LSBU-Electronics-Lab/MicroPython/wiki).
+
 ## Installing PyCharm Community Edition and Setting Up Micro:bit V2
 
 To get started with MicroPython on the micro:bit, we recommend using PyCharm Community Edition, a powerful Integrated Development Environment (IDE) that makes it easy to write and upload code to your micro:bit.
