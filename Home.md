@@ -1,1 +1,53 @@
-Description of each lab and menu summary
+# Introduction to MicroPython Labs with Micro:bit
+
+Welcome to the MicroPython labs for the micro:bit! These labs are designed to help you learn how to program the micro:bit using MicroPython. Each lab covers different aspects of programming and hardware control, such as using sensors, controlling LEDs, and more. By the end of these labs, you'll have a solid understanding of how to write and run MicroPython code on the micro:bit.
+
+## Installing PyCharm Community Edition and Setting Up Micro:bit V2
+
+To get started with MicroPython on the micro:bit, we recommend using PyCharm Community Edition, a powerful Integrated Development Environment (IDE) that makes it easy to write and upload code to your micro:bit.
+
+### Step-by-Step Installation Guide
+
+1. **Download and Install PyCharm Community Edition**
+   - Go to the [PyCharm download page](https://www.jetbrains.com/pycharm/download/).
+   - Choose the Community edition (which is free) and download it.
+   - Run the installer and follow the on-screen instructions to install PyCharm.
+
+2. **Install MicroPython Plugin**
+   - Open PyCharm after installation.
+   - Go to `File` > `Settings` (or `PyCharm` > `Preferences` on macOS).
+   - Navigate to `Plugins` in the sidebar.
+   - Search for "MicroPython" and click `Install`.
+   - Restart PyCharm to activate the plugin.
+
+3. **Configure PyCharm for Micro:bit**
+   - After restarting PyCharm, go to `File` > `Settings` (or `PyCharm` > `Preferences` on macOS).
+   - Navigate to `Languages & Frameworks` > `MicroPython`.
+   - Select `BBC micro:bit` as the device.
+   - Set the path to the MicroPython interpreter. This will usually be a path to the Python executable installed on your system.
+
+4. **Connect Your Micro:bit**
+   - Connect your micro:bit to your computer using a MicroUSB cable.
+   - Make sure the micro:bit is detected by your computer.
+
+5. **Create a New Project**
+   - Go to `File` > `New Project`.
+   - Choose a location for your project and click `Create`.
+
+6. **Write and Upload Your First Script**
+   - Right-click on the `src` folder (or any folder in your project) and select `New` > `Python File`.
+   - Name your file (e.g., `hello_world.py`).
+   - Write a simple script, such as:
+     ```python
+     from microbit import *
+
+     while True:
+         display.scroll("Hello, World!")
+     ```
+   - Save the file and click the `Upload` button in the toolbar to upload the script to your micro:bit.
+
+### Conclusion
+
+Now you're all set to start experimenting with MicroPython on your micro:bit using PyCharm Community Edition! Follow the individual lab instructions to learn more about different functionalities and build exciting projects.
+
+For more detailed tutorials and resources, refer to the [LSBU Electronics Lab GitHub repository](https://github.com/LSBU-Electronics-Lab/MicroPython).
