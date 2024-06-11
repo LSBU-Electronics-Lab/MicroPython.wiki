@@ -28,9 +28,9 @@ Here is the complete code with comments:
 ```python
 from microbit import *
 
-car_address = 0x010
-left_light = 0x04
-right_light = 0x08
+car_address = 0x010  # I2C address for the car
+left_light = 0x04  # Constant for the left light
+right_light = 0x08  # Constant for the right light
 
 def set_car_lights(light, R, G, B):
     """
@@ -41,18 +41,19 @@ def set_car_lights(light, R, G, B):
     :param G: Green intensity (0-255)
     :param B: Blue intensity (0-255)
     """
-    if R > 255 or G > 255 or B > 255:
-        raise ValueError
+    if R > 255 or G > 255 or B > 255:  # Ensure RGB values are within valid range
+        raise ValueError  # Raise a ValueError if any value is out of range
 
+    # Write the light and RGB values to the car via I2C
     i2c.write(car_address, bytearray([light, R, G, B]))
 
 try:
-    # Attempt to set the left light color
+    # Attempt to set the left light color with an invalid value to trigger an error
     set_car_lights(left_light, 300, 3, 3)
-    # Attempt to set the right light color
+    # Attempt to set the right light color with valid values
     set_car_lights(right_light, 0, 255, 0)
 except ValueError:
-    print("There was an error")
+    print("There was an error")  # Print an error message if a ValueError is raised
 ```
 
 ### Code Explanation
