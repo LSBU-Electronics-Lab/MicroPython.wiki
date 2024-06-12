@@ -1,5 +1,5 @@
 
-# Lab 2: Data Structures in MicroPython
+# Data Structures in MicroPython
 
 ## Objective
 The objective of this lab is to introduce data structures in MicroPython and apply them to control the Cute Bot. You will learn how to use lists and dictionaries to manage data and interact with the micro:bit.
