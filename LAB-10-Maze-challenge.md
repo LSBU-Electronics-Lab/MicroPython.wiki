@@ -1,6 +1,3 @@
-# Creating the content for Lab 9 with guidelines and ideas for navigating a maze without providing actual code
-
-lab9_content = """
 # Lab 9: Integrating Sensors and Motors for Maze Navigation
 
 ## Objective
