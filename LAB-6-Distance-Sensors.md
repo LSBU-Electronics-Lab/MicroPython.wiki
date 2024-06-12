@@ -1,5 +1,5 @@
 
-# Lab 6: Using the Distance Sensor in MicroPython
+# Using the Distance Sensor in MicroPython
 
 ## Objective
 The objective of this lab is to use the distance sensor on the Cute Bot with MicroPython. You will learn how to measure distance and use it to control the robot's behavior.
