@@ -1,6 +1,3 @@
-# Writing the content for Lab 8 to a markdown file
-
-lab8_content = """
 # Lab 8: Line Tracking in MicroPython
 
 ## Objective
