@@ -1,5 +1,5 @@
 
-# Introduction to Variables in MicroPython
+# Variables in MicroPython
 
 ## Objective
 The objective of this lab is to introduce basic variable usage in MicroPython and apply it to control the Cute Bot. You will learn how to define variables, use them in operations, and display their values on the micro:bit's LED matrix.
