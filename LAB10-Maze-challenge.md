@@ -1,4 +1,4 @@
-Integrating Sensors and Motors for Maze Navigation
+# Integrating Sensors and Motors for Maze Navigation
 
 ## Objective
 The objective of this lab is to integrate all the functions from the previous labs (sensors and motors) into a single program to enable the Cute Bot to navigate a maze. This lab will provide guidelines and ideas on how to achieve this without providing the actual programming code.
