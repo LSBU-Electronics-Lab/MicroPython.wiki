@@ -9,7 +9,7 @@ To get started with MicroPython on the micro:bit, we recommend using PyCharm Com
 ### Step-by-Step Installation Guide
 
 1. **Download and Install PyCharm Community Edition**
-   - Go to the #**[PyCharm download page](https://www.jetbrains.com/pycharm/download/other.html).
+   - Go to the **[PyCharm download page](https://www.jetbrains.com/pycharm/download/other.html).
    - Choose the Community edition (which is free) and download it.
    - Run the installer and follow the on-screen instructions to install PyCharm.
 
