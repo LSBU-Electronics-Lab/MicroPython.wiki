@@ -1,5 +1,5 @@
 
-# Lab 5: Setting Car Lights in MicroPython
+# Setting Car Lights in MicroPython
 
 ## Objective
 The objective of this lab is to control the lights of the Cute Bot using MicroPython. You will learn how to set the LED lights on the micro:bit and the Cute Bot.
