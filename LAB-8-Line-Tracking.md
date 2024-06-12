@@ -1,4 +1,4 @@
-# Lab 8: Line Tracking in MicroPython
+# Line Tracking in MicroPython
 
 ## Objective
 The objective of this lab is to use the line tracking sensors on the Cute Bot with MicroPython. You will learn how to read sensor values and use them to control the robot's movement.
