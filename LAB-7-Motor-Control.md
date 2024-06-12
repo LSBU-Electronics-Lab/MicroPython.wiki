@@ -1,5 +1,5 @@
 
-# Lab 7: Controlling Motors in MicroPython
+# Controlling Motors in MicroPython
 
 ## Objective
 The objective of this lab is to control the motors of the Cute Bot using MicroPython. You will learn how to set the speed and direction of the motors.
