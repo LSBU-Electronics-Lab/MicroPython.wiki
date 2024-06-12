@@ -2,6 +2,24 @@
 
 Welcome to the MicroPython labs for the micro:bit! These labs are designed to help you learn how to program the micro:bit using MicroPython. Each lab covers different aspects of programming and hardware control, such as using sensors, controlling LEDs, and more. By the end of these labs, you'll have a solid understanding of how to write and run MicroPython code on the micro:bit.
 
+# CAUTION
+
+Be aware of the following instructions before connecting the robot to the USB cable:
+
+## Stand
+
+![20240321_125413 (2)](https://github.com/LSBU-Electronics-Lab/MicroPython/assets/126675512/c96c2b47-0436-4730-9f9c-deb3e790f9ef)
+
+First, use the stand provided to prevent the robot from running off the table. Sometimes, motor code could be uploaded, and the robot might run off the table and fall to the floor.
+
+## Ultrasonic Sensor
+
+![cutebot_01_02 (1)](https://github.com/LSBU-Electronics-Lab/MicroPython/assets/126675512/6a8bab9c-e5e9-4f76-af98-d831cacc56ac)
+
+
+Ensure that you connect the ultrasonic sensor to the correct slot labeled `SR04` instead of the one labeled `I2C`. The ultrasonic sensor chip can overheat if connected incorrectly, posing a risk of damaging the sensor and causing a fire hazard.
+
+
 ## Installing PyCharm Community Edition and Setting Up Micro:bit V2
 
 To get started with MicroPython on the micro:bit, we recommend using PyCharm Community Edition, a powerful Integrated Development Environment (IDE) that makes it easy to write and upload code to your micro:bit.
