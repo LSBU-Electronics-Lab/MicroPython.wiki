@@ -1,5 +1,5 @@
 
-# Lab 3: Control Flow in MicroPython
+# Control Flow in MicroPython
 
 ## Objective
 The objective of this lab is to introduce control flow structures in MicroPython and apply them to control the Cute Bot. You will learn how to use loops and conditional statements to create interactive behaviors.
