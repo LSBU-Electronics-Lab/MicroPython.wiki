@@ -65,6 +65,8 @@ To get started with MicroPython on the micro:bit, we recommend using PyCharm Com
          display.scroll("Hello, World!")
      ```
    - Save the file and click on the `Run` option on the toolbar menu at the top of the window and select `Run Flash` to upload the script to your micro:bit.
+   - The orange light at the back of the Microbit will flash while uploading the program.
+   - When the light stops flashing the upload will be complete. 
 
 ### Conclusion
 
