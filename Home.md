@@ -27,9 +27,14 @@ To get started with MicroPython on the micro:bit, we recommend using PyCharm Com
 ### Step-by-Step Installation Guide
 
 1. **Download and Install PyCharm Community Edition**
+   - Search on the Windows search bar for Pycharm, it might already be installed (Skip to step 2 if it is installed) 
    - Go to the [PyCharm download page](https://www.jetbrains.com/pycharm/download/other.html).
    - Choose the Community edition (which is free) and download it.
    - Run the installer and follow the on-screen instructions to install PyCharm.
+
+2. **Create a New Project**
+   - Go to `File` > `New Project`.
+   - Choose a location for your project (Usually a good approach is to create a folder with your name on the desktop and select the location for your project)and click `Create`.
 
 2. **Install MicroPython Plugin**
    - Open PyCharm after installation.
@@ -41,20 +46,17 @@ To get started with MicroPython on the micro:bit, we recommend using PyCharm Com
 3. **Configure PyCharm for Micro:bit**
    - After restarting PyCharm, go to `File` > `Settings` (or `PyCharm` > `Preferences` on macOS).
    - Navigate to `Languages & Frameworks` > `MicroPython`.
-   - Select `BBC micro:bit` as the device.
-   - Set the path to the MicroPython interpreter. This will usually be a path to the Python executable installed on your system.
+   - Select `BBC micro:bit V2` as the device.
+   - Click OK and apply to close the settings window
+   - On the code window there will be a blue message on the top right hand corner which suggest installing all the libraries for microbit.
+   - Click on the blue messages to install libraries.
 
 4. **Connect Your Micro:bit**
    - Connect your micro:bit to your computer using a MicroUSB cable.
    - Make sure the micro:bit is detected by your computer.
 
-5. **Create a New Project**
-   - Go to `File` > `New Project`.
-   - Choose a location for your project and click `Create`.
-
 6. **Write and Upload Your First Script**
-   - Right-click on the `src` folder (or any folder in your project) and select `New` > `Python File`.
-   - Name your file (e.g., `hello_world.py`).
+   - Right-click on the `main.py` file its should be created by default. If it is not there create a main.py file.
    - Write a simple script, such as:
      ```python
      from microbit import *
@@ -62,7 +64,7 @@ To get started with MicroPython on the micro:bit, we recommend using PyCharm Com
      while True:
          display.scroll("Hello, World!")
      ```
-   - Save the file and click the `Upload` button in the toolbar to upload the script to your micro:bit.
+   - Save the file and click on the `Run` option on the toolbar menu at the top of the window and select `Run Flash` to upload the script to your micro:bit.
 
 ### Conclusion
 
