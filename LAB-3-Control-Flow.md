@@ -25,6 +25,10 @@ The objective of this lab is to introduce control flow structures in MicroPython
 ### Step 1: Using Conditional Statements
 Conditional statements allow you to execute code based on certain conditions. Let's use an if-else statement.
 
+### Button A and Button B
+
+![microbit-button-a-b-labelspng](https://github.com/LSBU-Electronics-Lab/MicroPython/assets/126675512/36fa331c-c52a-4854-a870-5c19f6137eb6)
+
 ```python
 from microbit import *
 
