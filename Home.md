@@ -47,6 +47,9 @@ To get started with MicroPython on the micro:bit, we recommend using PyCharm Com
    - After restarting PyCharm, go to `File` > `Settings` (or `PyCharm` > `Preferences` on macOS).
    - Navigate to `Languages & Frameworks` > `MicroPython`.
    - Select `BBC micro:bit V2` as the device.
+   - Select 'Auto-detect device path'
+
+   ![image](https://github.com/user-attachments/assets/14458929-73fc-4de7-8f9b-6be64f6298f5)
    - Click OK and apply to close the settings window
    - On the code window there will be a blue message on the top right hand corner which suggest installing all the libraries for microbit.
    - Click on the blue messages to install libraries.
