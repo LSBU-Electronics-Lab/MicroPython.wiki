@@ -41,19 +41,18 @@ def set_car_lights(light, R, G, B):
     :param G: Green intensity (0-255)
     :param B: Blue intensity (0-255)
     """
-    if R > 255 or G > 255 or B > 255:  # Ensure RGB values are within valid range
-        raise ValueError  # Raise a ValueError if any value is out of range
+    #if R > 255 or G > 255 or B > 255:  # Ensure RGB values are within valid range
+    #    raise ValueError  # Raise a ValueError if any value is out of range
 
     # Write the light and RGB values to the car via I2C
     i2c.write(car_address, bytearray([light, R, G, B]))
 
-try:
-    # Attempt to set the left light color with an invalid value to trigger an error
-    set_car_lights(left_light, 300, 3, 3)
-    # Attempt to set the right light color with valid values
-    set_car_lights(right_light, 0, 255, 0)
-except ValueError:
-    print("There was an error")  # Print an error message if a ValueError is raised
+
+set_car_lights(left_light, 300, 3, 3)
+   
+set_car_lights(right_light, 0, 255, 0)
+
+
 ```
 
 ### Code Explanation
